@@ -1,6 +1,8 @@
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"><img src="assets/hero.webp" alt="Hello, I'm Anastasiia Hrokhovska. IoT student and founder" width="100%"></picture></p>
 
 <p align="center">
+<a href="https://www.linkedin.com/in/anastasiia-hrokhovska-047b4b300/"><img src="assets/l-linkedin.svg" alt="LinkedIn" height="60"></a>
+<a href="mailto:anastasiagrohovska35@gmail.com"><img src="assets/l-email.svg" alt="Email: anastasiagrohovska35@gmail.com" height="60"></a>
 <a href="https://t.me/anei_english"><img src="assets/l-telegram.svg" alt="Telegram" height="60"></a>
 <a href="https://www.instagram.com/n_hrokh_eng/"><img src="assets/l-instagram.svg" alt="Instagram" height="60"></a>
 <a href="https://t.me/AnHrok"><img src="assets/l-write.svg" alt="Write to me" height="60"></a>
