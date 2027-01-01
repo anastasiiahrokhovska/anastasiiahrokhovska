@@ -8,7 +8,7 @@
 <a href="https://t.me/AnHrok"><img src="assets/l-write.svg" alt="Write to me" height="60"></a>
 </p>
 
-<p align="center"><img src="assets/about.webp" alt="Get to know me. I teach English and study IT at Lviv Polytechnic, so my lessons turned into websites. Now I build a school called ANEI and a skin tracker called Clearlapse." width="100%"></p>
+<p align="center"><img src="assets/about.webp" alt="Get to know me. I'm an IoT student at Lviv Polytechnic who builds web apps from the database to the last button. Now: Clearlapse, an AI skin tracker, and ANEI, an English learning platform." width="100%"></p>
 
 ### A bit about me
 
